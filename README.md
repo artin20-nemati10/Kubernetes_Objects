@@ -6,9 +6,9 @@ Small, hands-on Kubernetes examples that I wrote while learning DevOps. Each fol
 
 | # | Project | Concepts |
 |---|---------|----------|
-| 00 | [Nginx Pod](./00_Pod) | Pod, labels, YAML structure |
-| 01 | [Nginx ReplicaSet](./01_ReplicaSet) | ReplicaSet, selectors, self-healing |
-| 02 | [Nginx Deployment](./02_Deployment) | Deployment, rolling updates, rollback, resource limits |
+| 01 | [Nginx Pod](./00_Pod) | Pod, labels, YAML structure |
+| 02 | [Nginx ReplicaSet](./01_ReplicaSet) | ReplicaSet, selectors, self-healing |
+| 03 | [Nginx Deployment](./02_Deployment) | Deployment, rolling updates, rollback, resource limits |
 
 ## Roadmap
 
