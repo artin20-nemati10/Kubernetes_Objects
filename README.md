@@ -28,9 +28,9 @@ Small, hands-on Kubernetes examples that I wrote while learning DevOps. Each fol
 ## How to Use
 
 ```bash
-git clone https://github.com/USERNAME/k8s-projects.git
-cd k8s-projects/02-nginx-deployment
-kubectl apply -f deployment.yaml
+git clone https://github.com/artin20-nemati10/Kubernetes_Objects.git
+cd Kubernetes_Objects/03_Deployment/
+kubectl apply -f deploy.yaml
 kubectl get pods
 ```
 
