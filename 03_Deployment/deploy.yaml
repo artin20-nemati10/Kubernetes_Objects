@@ -7,8 +7,8 @@ metadata:
 spec:
   replicas: 3
   selector: 
-  matchLabels:
-    app: web
+    matchLabels:
+      app: web
   strategy:
     type: RollingUpdate
     rollingUpdate:
@@ -21,7 +21,7 @@ spec:
     spec:
       containers:
         - name: nginx
-          image : docker.devneeds.ir/nginx:alpine
+          image: nginx:alpine
           ports:
             - containerPort: 80
           resources:
